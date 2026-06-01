@@ -1,5 +1,7 @@
 ## Recent News
 For a complete archive of media coverage and featured articles, please visit [press coverage](/press.html).
+* **June 1, 2026:** Started at [Argonne National Laboratory](https://www.anl.gov/) as Visiting PhD Student
+* **May 29, 2026:** Passed my Qualifying Exams! 🎉
 * **December 18, 2025:** Profiled as a [People of ACM](https://www.acm.org/articles/people-of-acm/2025/julia-gersey) feature
 * **November 5, 2025:** Featured in [UM ECE News](https://ece.engin.umich.edu/stories/julia-gersey-named-editor-in-chief-of-association-of-computing-machinery-xrds-magazine) on serving as EiC of ACM XRDS
 * **October 9, 2025:** Selected as [Editor-in-Chief](https://www.acm.org/media-center/acm-updates) of [ACM XRDS Magazine](https://xrds.acm.org/)! 
