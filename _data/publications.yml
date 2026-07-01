@@ -1,5 +1,22 @@
 main:
 
+  - title: "NeighborDrive: Privacy-preserving Neighborhood Sensing through Outreach Vehicles" 
+    authors: Jatin Aggarwal, Shang Gao, Amelie Bonde, Zhili He, <strong>Julia Gersey</strong>, Tomas Fernandez, Rahul Rejeev, Pei Zhang, Hae Young Noh
+    type: Workshop Paper
+    conference_short: SocialSys
+    conference: ACM BuildSys 4th International Workshop on Social Infrastructure Systems, 2026.
+    pdf: https://dl.acm.org/doi/pdf/10.1145/3765611.3815500
+    image: ./assets/img/socialsys.png
+    notes: Best Paper 2nd Place Award
+
+  - title: "Eventradar: Wide-Area Kilometric UAV Detection Via Propeller-Aware Sensing"
+    authors: Zhiting Zhou, Wenhua Ding, <strong>Julia Gersey</strong>, Xinglin Yu, Xingchen Liu, Haoyang Wang, Jingao Xu, Pei Zhang, Xinlei Chen
+    type: Demo
+    conference_short: SenSys
+    conference: ACM/IEEE International Conference on Embedded Artificial Intelligence and Sensing Systems, 2026.
+    pdf: https://ieeexplore.ieee.org/abstract/document/11575010
+    image: ./assets/img/eventradar.png
+
   - title: "Human vs. Machine: Comparing Urban Condition Classification Methods from Vehicular Vision" 
     authors: <strong>Julia Gersey</strong>, Troy Zhong, Jiale Zhang, Jesse Codling, Jackelyn Hwang, Pei Zhang
     type: Workshop Paper

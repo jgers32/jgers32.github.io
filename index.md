@@ -18,22 +18,21 @@ layout: homepage
 }
 </style>
 
-<div class="custom-alert">
-    <strong>I'll be at Argonne National Lab this summer working on multimodal AI for edge sensing systems <strong>🎉</strong> In Chicago and wanna chat research? I'll buy you a coffee!</strong>
-</div>
+<!-- <div class="custom-alert">
+    <strong> I'm at Argonne National Lab this summer working on multimodal AI with the systems🎉 In Chicago and wanna chat research? I'll buy you a coffee!</strong>
+</div> -->
 
+## About Me 
 
-## About Me
-
-I’m a Ph.D. student in Electrical & Computer Engineering at the [University of Michigan][U-Mich], advised by [Pei Zhang][PEI-Lab]. My research lies at the intersection of sensing networks, embedded systems, and applied machine learning. I build mobile sensing systems that integrate diverse modalities for real-world deployments, focusing on cross-modal fusion methods that reveal how multiple sensors capture complementary aspects of built and natural environments. I’m a [DOE Computational Science Graduate Fellow][DOE-CSGF] and the Editor-in-Chief of [ACM XRDS Magazine][ACM-XRDS].
+I'm a third-year Ph.D. candidate in Electrical & Computer Engineering at the [University of Michigan][U-Mich], advised by [Prof. Pei Zhang][PEI-Lab]. My research lies at the intersection of sensing networks, embedded systems, and applied machine learning. I design and deploy multimodal sensing systems that fuse heterogeneous sensor streams, and leverage cross-modal methods and edge AI inference to reveal how multiple sensors capture complementary aspects of built and natural environments. I'm a [DOE Computational Science Graduate Fellow][DOE-CSGF], [NSF Center for Pandemic Insights][NSF-CPI] Graduate Researcher, and the Editor-in-Chief of [ACM XRDS Magazine][ACM-XRDS].
 
 ---
 
 ## Research Interests
 
-- **Embedded & Mobile Computing:** smart cities, internet-of-things, wireless networks
-- **Sensor Networks:** urban & environmental monitoring, human health sensing
-- **Applied Machine Learning:** cross-modal fusion, integrating physical context
+- **Embedded & Mobile Computing:** wearable & field-deployed systems, low-power edge
+- **Sensor Networks:** environmental monitoring, remote wildlife sensing, human health
+- **Applied Machine Learning:** cross-modal fusion, edge AI, integrating physical context
 
 ---
 {% include_relative _includes/publications.md %}
@@ -42,20 +41,18 @@ I’m a Ph.D. student in Electrical & Computer Engineering at the [University of
 
 {% include_relative _includes/news.md %}
 
----
 
+<!-- 
 ## Affiliations
 - [U.S. Department of Energy][DOE-CSGF] - Computational Science Graduate Fellow
 - [ACM XRDS Magazine][ACM-XRDS] - Editor-in-Chief
 - [NSF Center for Pandemic Insights][NSF-CPI] - Graduate Researcher
 - [PiHi Samurai][PiHi] - Robotics Mentor
-- [Elevate Kids][Elevate] - Board Member
+- [Elevate Kids][Elevate] - Board Member -->
 
 ---
-Thanks for visiting my website! Here a map of recent visitors :) 
 
-<script type='text/javascript' id='clustrmaps' src='//cdn.clustrmaps.com/map_v2.js?cl=ffffff&w=300&t=m&d=TTHZKf_1hhvVLJgHTLuTRCBIfj-eXwzS7IWZfdI88QY&co=2d78ad&cmo=3acc3a&cmn=ff5353&ct=ffffff'></script>
-
+<i>Last updated: 6/30/2026</i>
 
 [U-Mich]: https://ece.engin.umich.edu
 [Pei-Zhang]: https://sites.google.com/view/peizhang/
