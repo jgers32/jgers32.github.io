@@ -24,7 +24,7 @@ layout: homepage
 
 ## About Me 
 
-I'm a third-year Ph.D. candidate in Electrical & Computer Engineering at the [University of Michigan][U-Mich], advised by [Prof. Pei Zhang][PEI-Lab]. My research lies at the intersection of embedded systems, sensor networks, and machine learning, with a focus on multimodal sensing systems deployed in real-world environments. I build intelligent systems that combine heterogeneous data streams (RGB, thermal, acoustic, air-quality) to detect meaningful events and changes in the environments they monitor. My work spans the full sensing pipeline, from hardware prototyping and field deployment to multimodal data analysis and applied machine learning, while operating under real-world power, communication, and compute constraints. 
+I'm a third-year Ph.D. candidate in Electrical & Computer Engineering at the [University of Michigan][U-Mich], advised by [Prof. Pei Zhang][PEI-Lab]. My research lies at the intersection of embedded systems, sensor networks, and machine learning, with a focus on intelligent multimodal sensing systems deployed in real-world environments. I build systems that combine heterogeneous data streams (RGB, thermal, acoustic, air quality) to detect meaningful events and changes in the environments they monitor. My work spans the full sensing pipeline, from hardware prototyping and field deployment to multimodal data analysis and applied machine learning, while operating under real-world power, communication, and compute constraints. 
 
 I'm a [DOE Computational Science Graduate Fellow][DOE-CSGF], an [NSF Center for Pandemic Insights][NSF-CPI] Graduate Researcher, a Visiting Ph.D. Researcher at [Argonne National Laboratory][ARGONNE], and Editor-in-Chief of [ACM XRDS Magazine][ACM-XRDS].
 
