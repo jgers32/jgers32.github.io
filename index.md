@@ -32,7 +32,7 @@ layout: homepage
 }
 
 .affiliation-logos img {
-    max-height: 48px;
+    max-height: 72px;
     width: auto;
     max-width: 100%;
 }
@@ -43,7 +43,7 @@ layout: homepage
     }
 
     .affiliation-logos img {
-        max-height: 36px;
+        max-height: 52px;
     }
 }
 </style>

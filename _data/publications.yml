@@ -9,7 +9,7 @@ main:
     status: to appear
 
   - title: "FloorPulse: Heart rate measurement at a distance using indirect floor vibrations" 
-    authors: Jesse Codling, <strong>Julia Gersey</strong>, Tomas Fernandez, Rahul Rejeev, Pei Zhang, Hae Young Noh
+    authors: Jesse Codling, <strong>Julia Gersey</strong>, Jeffrey Shulkin, Yen-Cheng Chang, Jiale Zhang, Hugo Latapie, Hae Young Noh, Pei Zhang, Yiwen Dong
     type: Journal Paper
     conference_short: DCE
     conference: Cambridge Data-Centric Engineering Journal, 2026.
