@@ -1,5 +1,7 @@
 ## Recent News
 For a complete archive of media coverage and featured articles, please visit [press coverage](/press.html).
+* **September 10, 2026:** MATCH poster accepted to [SC26](https://sc26.supercomputing.org/)
+* **September 4, 2026:** [FloorPulse paper](https://www.cambridge.org/core/journals/data-centric-engineering/article/floorpulse-heart-rate-measurement-at-a-distance-using-indirect-floor-vibrations/969C5D345B1D442D1274CA4A88781224?utm_campaign=shareaholic&utm_medium=twitter&utm_source=socialnetwork) published in Data-Centric Engineering Journal
 * **July 20, 2026:** At the Sage Grande [Summer of AI Hackathon](https://sagecontinuum.org/docs/events/2026-Sage-Summer-Hackathon)
 * **June 12, 2026:** I got married! 🎉
 * **June 1, 2026:** Started at [Argonne National Laboratory](https://www.anl.gov/) as Visiting PhD Student

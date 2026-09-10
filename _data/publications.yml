@@ -1,5 +1,21 @@
 main:
 
+  - title: "MATCH: Multimodal Alignment Through Contrastive Learning of Heterogeneous Sensor Streams at Static Nodes" 
+    authors: <strong>Julia Gersey</strong>, Nicola Ferrier
+    type: Poster
+    conference_short: SC26
+    conference: 2026 International Conference for High Performance Computing, Networking, Storage, and Analysis.
+    image: ./assets/img/match.png
+    status: to appear
+
+  - title: "FloorPulse: Heart rate measurement at a distance using indirect floor vibrations" 
+    authors: Jesse Codling, <strong>Julia Gersey</strong>, Tomas Fernandez, Rahul Rejeev, Pei Zhang, Hae Young Noh
+    type: Journal Paper
+    conference_short: DCE
+    conference: Cambridge Data-Centric Engineering Journal, 2026.
+    pdf: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/969C5D345B1D442D1274CA4A88781224/S2632673626100744a.pdf/floorpulse-heart-rate-measurement-at-a-distance-using-indirect-floor-vibrations.pdf
+    image: ./assets/img/floor-pulse.jpg
+
   - title: "NeighborDrive: Privacy-preserving Neighborhood Sensing through Outreach Vehicles" 
     authors: Jatin Aggarwal, Shang Gao, Amelie Bonde, Zhili He, <strong>Julia Gersey</strong>, Tomas Fernandez, Rahul Rejeev, Pei Zhang, Hae Young Noh
     type: Workshop Paper
@@ -7,7 +23,7 @@ main:
     conference: ACM BuildSys 4th International Workshop on Social Infrastructure Systems, 2026.
     pdf: https://dl.acm.org/doi/pdf/10.1145/3765611.3815500
     image: ./assets/img/socialsys.png
-    notes: Best Paper 2nd Place Award
+    award: Best Paper 2nd Place Award
 
   - title: "Eventradar: Wide-Area Kilometric UAV Detection Via Propeller-Aware Sensing"
     authors: Zhiting Zhou, Wenhua Ding, <strong>Julia Gersey</strong>, Xinglin Yu, Xingchen Liu, Haoyang Wang, Jingao Xu, Pei Zhang, Xinlei Chen
@@ -23,7 +39,7 @@ main:
     conference_short: BALANCES
     conference: ACM International Workshop on Big Data and Machine Learning for Smart Buildings and Cities, 2025.
     pdf: https://dl.acm.org/doi/10.1145/3736425.3772319
-    image: ./assets/img/final-balances.png
+    image: ./assets/img/balances.png
 
   - title: "‘Sniffing Out the City’ - Vehicular Multimodal Sensing for Environmental and Infrastructure Analysis" 
     authors: <strong>Julia Gersey</strong>, Jatin Aggarwal, Jiale Zhang, Jesse Codling, Pei Zhang
@@ -32,8 +48,8 @@ main:
     conference: ACM Conference on Embedded Networked Sensor Systems, 2025.
     pdf: https://dl.acm.org/doi/10.1145/3715014.3724043
     poster: ./content/Sniffing-out-the-City.pdf
-    image: ./assets/img/sniffing.png
-    notes: Best Poster Award
+    image: ./assets/img/sniff.png
+    award: Best Poster Award
 
   - title: "Pilot Study of Deploying IoT Micro Air Quality Sensors in an Urban Environment: Lessons Learned"
     authors: <strong>Julia Gersey</strong>, Brian Krupp, Jonathon Fagert 
