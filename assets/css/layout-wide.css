@@ -43,7 +43,7 @@ body { padding: 0 !important; }
   display: flex;
   flex-wrap: wrap;
   gap: 0.25rem 1.4rem;
-  font-size: 0.95rem;
+  font-size: 1.05rem;
 }
 .topnav-links a { color: inherit; }
 .topnav-links a:hover { color: var(--accent); }
