@@ -1,6 +1,6 @@
 <h2 id="publications" style="margin: 25px 0px 15px !important;">Selected Publications</h2>
 
-<p>Please refer to my <a href="https://scholar.google.com/citations?user=prJY8nAAAAAJ&hl=en&oi=ao/">Google Scholar profile</a> for a comprehensive list.<br></p>
+<p>Please refer to my <a href="https://scholar.google.com/citations?user=prJY8nAAAAAJ&hl=en&oi=ao/">Google Scholar</a> for a comprehensive list.<br></p>
  
 <div class="publications">
 <ol class="bibliography">
@@ -11,10 +11,7 @@
 <div class="pub-row" style="margin-top: -1em;">
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 10px;padding-left: 5px;">
     {% if link.image %} 
-    <img src="{{ link.image }}" class="teaser img-fluid z-depth-1" style="width=100;height=50%">
-    {% endif %}
-    {% if link.conference_short %} 
-    <abbr class="badge">{{ link.conference_short }}</abbr>
+    <img src="{{ link.thumbnail | default: link.image }}" class="teaser img-fluid z-depth-1" alt="{{ link.title }}">
     {% endif %}
   </div>
   <div class="col-sm-9" style="position: relative;padding-right: 10px;padding-left: 20px; font-size: 16px !important;">

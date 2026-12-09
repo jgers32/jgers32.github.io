@@ -52,28 +52,41 @@ layout: homepage
     <strong> I'm at Argonne National Lab this summer working on multimodal AI with the systems🎉 In Chicago and wanna chat research? I'll buy you a coffee!</strong>
 </div> -->
 
-## About Me 
+<div class="hero">
+{% include profile.html %}
+<div class="hero-text" markdown="1">
 
-I'm a third-year Ph.D. candidate in Electrical & Computer Engineering at the [University of Michigan][U-Mich], advised by [Prof. Pei Zhang][PEI-Lab]. My research lies at the intersection of embedded systems, sensor networks, and machine learning, with a focus on **intelligent multimodal sensing systems** deployed in real-world environments. I build systems that combine heterogeneous data streams (RGB, thermal, acoustic, air quality) to detect meaningful events and changes in the environments they monitor. My work spans the full sensing pipeline, from hardware prototyping and field deployment to multimodal data analysis and applied machine learning, while operating under real-world power, communication, and compute constraints. 
+# Julia Gersey
 
-I'm a U.S. Department of Energy [Computational Science Graduate Fellow][DOE-CSGF], a [NSF Center for Pandemic Insights][NSF-CPI] Graduate Researcher, and Editor-in-Chief of [ACM XRDS Magazine][ACM-XRDS].
+I'm a third-year Ph.D. candidate in Electrical & Computer Engineering at the University of Michigan, where I'm advised by [Prof. Pei Zhang][Pei-Zhang] in the [PEI Lab][PEI-Lab]. My research lies at the intersection of embedded systems, sensor networks, and machine learning, with a focus on **intelligent multimodal sensing systems** for real-world environments.
+
+I'm interested in how sensing systems can learn from heterogeneous data streams (visual, thermal, acoustic, vibration, and environmental) to better understand their surroundings, remain resilient to sensor failures, and make autonomous sensing decisions. My work spans the full sensing pipeline, from hardware prototyping and field deployments to multimodal representation learning and applied machine learning, with an emphasis on operating under real-world power, communication, and computational constraints.
+
+I'm a U.S. Department of Energy [Computational Science Graduate Fellow][DOE-CSGF] (DOE CSGF), a [NSF Center for Pandemic Insights][NSF-CPI] Graduate Researcher (NSF CPI), and Editor-in-Chief of [ACM XRDS Magazine][ACM-XRDS].
+
+<!-- I'm a third-year Ph.D. candidate in Electrical & Computer Engineering at the University of Michigan, where I'm part of the [PEI Lab][PEI-Lab] advised by [Prof. Pei Zhang][Pei-Zhang]. My research lies at the intersection of embedded systems, sensor networks, and machine learning, with a focus on **intelligent multimodal sensing systems** deployed in real-world environments. I build systems that combine heterogeneous data streams (RGB, thermal, acoustic, air quality) to detect meaningful events and changes in the environments they monitor. My work spans the full sensing pipeline, from hardware prototyping and field deployment to multimodal data analysis and applied machine learning, while operating under real-world power, communication, and compute constraints. 
+
+I'm a U.S. Department of Energy [Computational Science Graduate Fellow][DOE-CSGF] (DOE CSGF), a [NSF Center for Pandemic Insights][NSF-CPI] Graduate Researcher (NSF CPI), and Editor-in-Chief of [ACM XRDS Magazine][ACM-XRDS]. -->
 
 <div class="affiliation-logos">
-    <a href="https://www.krellinst.org/csgf/" target="_blank" rel="noopener"><img src="/images/logos/doe-csgf.png" alt="DOE Computational Science Graduate Fellowship"></a>
+    <a href="https://www.krellinst.org/csgf/" target="_blank" rel="noopener"><img src="/images/logos/doe-csgf-long.png" alt="DOE Computational Science Graduate Fellowship"></a>
     <a href="https://www.pandemicinsights.org/" target="_blank" rel="noopener"><img src="/images/logos/NSF+CPI_logo_stacked.webp" alt="NSF Center for Pandemic Insights"></a>
     <!-- <a href="https://ece.engin.umich.edu" target="_blank" rel="noopener"><img src="/images/logos/um-ece-logo.png" alt="University of Michigan ECE"></a> -->
     <!-- <a href="https://www.anl.gov/" target="_blank" rel="noopener"><img src="/images/logos/argonne.png" alt="Argonne National Laboratory"></a> -->
     <a href="https://xrds.acm.org" target="_blank" rel="noopener"><img src="/images/logos/xrds.jpg" alt="ACM XRDS Magazine"></a>
 </div>
 
+</div>
+</div>
 
+<!--
 ---
-
+ 
 ## Research Interests
 
 - **Embedded & Mobile Computing:** wearable & field-deployed systems, low-power edge
 - **Sensor Networks:** environmental monitoring, remote wildlife sensing, human health
-- **Applied Machine Learning:** cross-modal fusion, edge AI, change detection
+- **Applied Machine Learning:** cross-modal fusion, edge AI, change detection -->
 
 ---
 {% include_relative _includes/publications.md %}
@@ -92,8 +105,7 @@ I'm a U.S. Department of Energy [Computational Science Graduate Fellow][DOE-CSGF
 - [Elevate Kids][Elevate] - Board Member -->
 
 
-[U-Mich]: https://ece.engin.umich.edu
-[Pei-Zhang]: https://sites.google.com/view/peizhang/
+[Pei-Zhang]: https://sites.google.com/view/peizhang/home?authuser=0
 [PEI-Lab]: https://peilab.eecs.umich.edu/
 [DOE-CSGF]: https://www.krellinst.org/csgf/
 [NSF-CPI]: https://www.pandemicinsights.org/

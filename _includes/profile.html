@@ -1,0 +1,32 @@
+<div class="profile">
+  {% if site.avatar %}
+  <img class="profile-photo" src="{{ site.avatar }}" alt="Photo of {{ site.title }}">
+  {% endif %}
+  <!-- <h1 class="profile-name">{{ site.title }}</h1> -->
+  {% if site.position %}<div class="profile-position">{{ site.position }}</div>{% endif %}
+  <div class="profile-org">
+    {% if site.department %}<div>{{ site.department }}</div>{% endif %}
+    {% if site.affiliation %}
+    <div>{% if site.affiliation_link %}<a href="{{ site.affiliation_link }}" rel="noopener">{{ site.affiliation }}</a>{% else %}{{ site.affiliation }}{% endif %}</div>
+    {% endif %}
+  </div>
+  {% if site.email %}<div class="profile-email">{{ site.email }}</div>{% endif %}
+
+  <div class="social-icons">
+    {% if site.google_scholar %}
+    <a href="{{ site.google_scholar }}" title="Google Scholar"><i class="ai ai-google-scholar" style="font-size:1.2rem"></i></a>
+    {% endif %}
+    {% if site.cv_link %}
+    <a href="{{ site.cv_link }}" title="CV"><i class="ai ai-cv" style="font-size:1.3rem;"></i></a>
+    {% endif %}
+    {% if site.github_link %}
+    <a href="{{ site.github_link }}" title="GitHub"><i class="fab fa-github"></i></a>
+    {% endif %}
+    {% if site.linkedin %}
+    <a href="{{ site.linkedin }}" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+    {% endif %}
+    {% if site.orcid %}
+    <a href="{{ site.orcid }}" title="ORCID"><i class="fab fa-orcid"></i></a>
+    {% endif %}
+  </div>
+</div>

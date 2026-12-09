@@ -5,8 +5,19 @@ main:
     type: Poster
     conference_short: SC26
     conference: 2026 International Conference for High Performance Computing, Networking, Storage, and Analysis.
+    pdf: https://sc26.supercomputing.org/proceedings/posters/poster_files/rpost221s2-file3.pdf
     image: ./assets/img/match.png
-    status: to appear
+    thumbnail: ./assets/img/thumbs/match.png
+
+  - title: "From General Audio to Sports Vibration: Cross-Modal Learning for Vibration-Based Crowd Monitoring" 
+    authors: Yen-Cheng Chang, Jesse Codling, Jiale Zhang, <strong>Julia Gersey</strong>, Tomas Fernandex, Hugo Latapie, Hae Young Noh, Pei Zhang, Yiwen Dong
+    type: Journal Paper
+    conference_short: TOSN
+    conference: 2026 ACM Transactions on Sensor Networks
+    pdf: https://dl.acm.org/doi/pdf/10.1145/3860331
+    image: ./assets/img/vila_tosn.png
+    thumbnail: ./assets/img/thumbs/vila_tosn.png
+
 
   - title: "FloorPulse: Heart rate measurement at a distance using indirect floor vibrations" 
     authors: Jesse Codling, <strong>Julia Gersey</strong>, Jeffrey Shulkin, Yen-Cheng Chang, Jiale Zhang, Hugo Latapie, Hae Young Noh, Pei Zhang, Yiwen Dong
@@ -15,6 +26,7 @@ main:
     conference: Cambridge Data-Centric Engineering Journal, 2026.
     pdf: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/969C5D345B1D442D1274CA4A88781224/S2632673626100744a.pdf/floorpulse-heart-rate-measurement-at-a-distance-using-indirect-floor-vibrations.pdf
     image: ./assets/img/floor-pulse.jpg
+    thumbnail: ./assets/img/thumbs/floor-pulse.png
 
   - title: "NeighborDrive: Privacy-preserving Neighborhood Sensing through Outreach Vehicles" 
     authors: Jatin Aggarwal, Shang Gao, Amelie Bonde, Zhili He, <strong>Julia Gersey</strong>, Tomas Fernandez, Rahul Rejeev, Pei Zhang, Hae Young Noh
@@ -23,6 +35,7 @@ main:
     conference: ACM BuildSys 4th International Workshop on Social Infrastructure Systems, 2026.
     pdf: https://dl.acm.org/doi/pdf/10.1145/3765611.3815500
     image: ./assets/img/socialsys.png
+    thumbnail: ./assets/img/thumbs/socialsys.png
     award: Best Paper 2nd Place Award
 
   - title: "Eventradar: Wide-Area Kilometric UAV Detection Via Propeller-Aware Sensing"
@@ -32,6 +45,7 @@ main:
     conference: ACM/IEEE International Conference on Embedded Artificial Intelligence and Sensing Systems, 2026.
     pdf: https://ieeexplore.ieee.org/abstract/document/11575010
     image: ./assets/img/eventradar.png
+    thumbnail: ./assets/img/thumbs/eventradar.png
 
   - title: "Human vs. Machine: Comparing Urban Condition Classification Methods from Vehicular Vision" 
     authors: <strong>Julia Gersey</strong>, Troy Zhong, Jiale Zhang, Jesse Codling, Jackelyn Hwang, Pei Zhang
@@ -40,6 +54,7 @@ main:
     conference: ACM International Workshop on Big Data and Machine Learning for Smart Buildings and Cities, 2025.
     pdf: https://dl.acm.org/doi/10.1145/3736425.3772319
     image: ./assets/img/balances.png
+    thumbnail: ./assets/img/thumbs/balances.png
 
   - title: "‘Sniffing Out the City’ - Vehicular Multimodal Sensing for Environmental and Infrastructure Analysis" 
     authors: <strong>Julia Gersey</strong>, Jatin Aggarwal, Jiale Zhang, Jesse Codling, Pei Zhang
@@ -49,6 +64,7 @@ main:
     pdf: https://dl.acm.org/doi/10.1145/3715014.3724043
     poster: ./content/Sniffing-out-the-City.pdf
     image: ./assets/img/sniff.png
+    thumbnail: ./assets/img/thumbs/sniffing.png
     award: Best Poster Award
 
   - title: "Pilot Study of Deploying IoT Micro Air Quality Sensors in an Urban Environment: Lessons Learned"
@@ -59,6 +75,7 @@ main:
     pdf: https://dl.acm.org/doi/10.5555/3637036.3637044
     page: https://sccvo.org/projects/leveraging-community-partners-and-iot-based-sensors-improve-localized-air-quality
     image: ./assets/img/aqiot-sensor.png
+    thumbnail: ./assets/img/thumbs/aqiot-sensor.png
 
   - title: "Towards Fine-Grained Air Quality Sensing in Urban Environments"
     authors: Brian Krupp, <strong>Julia Gersey</strong>, Jonathon Fagert, Tony Mlady
@@ -69,6 +86,7 @@ main:
     pdf: https://dl.acm.org/doi/10.1145/3560905.3568071
     page: https://sccvo.org/projects/leveraging-community-partners-and-iot-based-sensors-improve-localized-air-quality
     image: ./assets/img/sensys.png
+    thumbnail: ./assets/img/thumbs/sensys.png
 
   - title: "Campus Plate: Connecting Students on College Campuses to Reduce Food Waste and Food Insecurity"
     authors: Brian Krupp, <strong>Julia Gersey</strong>, Franklin Lebo
@@ -78,3 +96,4 @@ main:
     pdf: https://dl.acm.org/doi/10.1145/3538641.3561506
     page: https://mops.bw.edu/cp/
     image: ./assets/img/cp-racs.png
+    thumbnail: ./assets/img/thumbs/cp-racs.png
