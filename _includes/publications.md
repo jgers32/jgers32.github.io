@@ -17,7 +17,7 @@
   <div class="col-sm-9" style="position: relative;padding-right: 10px;padding-left: 20px; font-size: 16px !important;">
       <div class="title"><a href="{{ link.pdf }}">{{ link.title }}</a></div>
       <div class="author">{{ link.authors }}</div>
-      <div class="periodical"><em>{{ link.conference }}</em>
+      <div class="periodical">{% if link.conference_short %}<span class="venue-short">[{{ link.conference_short }}]</span> {% endif %}<em>{{ link.conference }}</em>
       </div>
     <div class="links">
       {% if link.pdf %} 

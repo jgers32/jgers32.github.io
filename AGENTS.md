@@ -12,7 +12,7 @@ Julia handles git (commits and pushes) herself. Don't commit or push unless aske
 - **Profile block** (photo, title, department, email, icons): `_includes/profile.html`.
   The values come from `_config.yml` (`position`, `department`, `affiliation`, `email`, ...).
 - **Publications**: data in `_data/publications.yml`, markup in `_includes/publications.md`.
-  `conference_short` is still in the data but deliberately not rendered.
+  `conference_short` (acronym + year, e.g. `SenSys 2025`) is shown in square brackets before the full `conference` name (which has no year), in the same gray as the rest of the line. Don't append the `type` (Poster, Demo, ...) to it; Julia removed that.
 - **News**: `_includes/news.md`. The nav's "News" link targets its auto id `#recent-news`.
 - **Press page**: `press.html`. It's mostly standalone, with articles in a JS array.
   Its front matter (`---`/`---`) is required so the shared nav include works.

@@ -30,7 +30,7 @@ body { padding: 0 !important; }
   background: var(--nav-bg);
 }
 .topnav-inner {
-  max-width: 1100px;
+  max-width: 960px;
   margin: 0 auto;
   padding: 14px 32px;
   display: flex;
@@ -50,7 +50,7 @@ body { padding: 0 !important; }
 
 /* ---------- Page body ---------- */
 .page {
-  max-width: 1100px;
+  max-width: 960px;
   margin: 0 auto;
   padding: 2.5rem 32px 3rem;
 }
@@ -58,7 +58,7 @@ body { padding: 0 !important; }
 /* ---------- Hero: profile beside About Me ---------- */
 .hero {
   display: grid;
-  grid-template-columns: 240px 1fr;
+  grid-template-columns: 200px 1fr;
   gap: 3rem;
   align-items: start;
   margin-bottom: 1.5rem;
@@ -66,10 +66,20 @@ body { padding: 0 !important; }
 .profile { text-align: left; line-height: 1.6; }
 .profile-photo {
   width: 100%;
-  max-width: 220px;
+  max-width: 180px;
   border-radius: 10%;
   display: block;
   margin: 0 0 1rem;
+}
+/* the frame keeps the photo's size and rounded corners; the image inside is
+   scaled up to crop in tighter on the face */
+.profile-photo { overflow: hidden; }
+.profile-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transform: scale(1.2);
+  transform-origin: 50% 15%;
 }
 .profile-name {
   font-size: 1.6rem;
@@ -168,6 +178,13 @@ body { padding: 0 !important; }
 /* nudge the text column down so the title lines up with the image top */
 .publications ol.bibliography li .col-sm-9 { padding-top: 4px; }
 .publications ol.bibliography li .title a:hover { text-decoration: underline; }
+/* underline my name in author lists */
+.publications ol.bibliography li .author strong {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+/* award line in red (also in publications.css, which jekyll serve swaps out) */
+.publications ol.bibliography li .pub-award { color: #e74d3c; }
 
 @media screen and (max-width: 600px) {
   .publications ol.bibliography li .pub-row { display: block !important; }
